@@ -1,0 +1,43 @@
+:root {
+    --bg: #0f172a;
+    --glass: rgba(255, 255, 255, 0.1);
+    --accent: #38bdf8;
+}
+
+body {
+    background: var(--bg);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.app-container {
+    width: 90%;
+    max-width: 400px;
+    height: 80vh;
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 30px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.mic-button {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    font-size: 30px;
+    cursor: pointer;
+    box-shadow: 0 0 20px var(--accent);
+    transition: transform 0.3s;
+}
+
+.mic-button:active { transform: scale(0.9); }
